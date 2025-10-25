@@ -45,12 +45,12 @@ Skilled communicator and team player, with proven experience in planning, resear
 
 ## ☁️ AWS & Cloud Expertise
 
-- **Compute:** EC2, Lambda, Elastic Beanstalk  
-- **Storage:** S3, EFS  
-- **Databases:** RDS (PostgreSQL, MySQL), DynamoDB  
-- **Networking & Security:** VPC, IAM, API Gateway, CloudFront  
-- **Infrastructure as Code:** AWS CloudFormation, Terraform (básico)  
-- **CI/CD:** GitHub Actions, AWS CodeBuild, CodePipeline  
+- **Compute:** EC2, Lambda, Elastic Beanstalk.  
+- **Storage:** S3, EFS.  
+- **Databases:** RDS (PostgreSQL, MySQL), DynamoDB.  
+- **Networking & Security:** VPC, IAM, API Gateway, CloudFront. 
+- **Infrastructure as Code:** AWS CloudFormation, Terraform (básico). 
+- **CI/CD:** GitHub Actions, AWS CodeBuild, CodePipeline. 
 
 ---
 
